@@ -758,6 +758,7 @@
       selectionSet.clear();
       state.pos = 0;
       render();
+      buildDirectory();
     });
     container.appendChild(allBtn);
 
@@ -771,6 +772,7 @@
         else selectionSet.add(opt);
         state.pos = 0;
         render();
+        buildDirectory();
       });
       container.appendChild(btn);
     });
@@ -916,6 +918,7 @@
     var q = directoryQuery.trim().toLowerCase();
 
     cities.forEach(function (city) {
+      if (state.cities.size && !state.cities.has(city)) return;
       var storesInCity = STORES.filter(function (s) { return s.city === city && s.products.length && (!state.times.size || state.times.has(s.slot)); });
       var cityBlocks = [];
       var cityTotalItems = 0;
@@ -924,6 +927,7 @@
         var storeNameMatches = !q || store.name.toLowerCase().indexOf(q) !== -1;
         var visibleProducts = store.products.filter(function (p) {
           if (hideDrawn && drawn[p.url]) return false;
+          if (state.items.size && !state.items.has(getCode(p.product))) return false;
           if (!q) return true;
           return storeNameMatches || p.product.toLowerCase().indexOf(q) !== -1;
         });
