@@ -495,6 +495,16 @@
 
   .store-meta { color: var(--ink-soft); font-size: 0.78rem; }
 
+  .slot-badge {
+    font-size: 0.72rem;
+    color: var(--steel);
+    font-weight: 700;
+    margin-left: 8px;
+    padding: 1px 7px;
+    border-radius: 999px;
+    border: 1px solid var(--steel);
+  }
+
   ul.items {
     list-style: none;
     margin: 6px 0 2px;
@@ -614,6 +624,7 @@
 
   <div class="filters" id="cityFilters" role="group" aria-label="依縣市篩選"></div>
   <div class="filters" id="itemFilters" role="group" aria-label="依品項篩選"></div>
+  <div class="filters" id="timeFilters" role="group" aria-label="依開抽時段篩選"></div>
   <div class="filters">
     <button class="chip" id="resetBtn">↺ 重設進度</button>
   </div>
@@ -651,7 +662,7 @@
   </footer>
 </div>
 
-<script id="draw-data" type="application/json">[{"city":"台北市","name":"Funbox-台北忠孝遠東SOGO","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/QmiRlTg"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/X0tq40y"}]},{"city":"台北市","name":"Funbox-新光三越站前店","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/qv5rcVN"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/oS8XeoS"}]},{"city":"台北市","name":"Funbox-天母SOGO","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/9wf803S"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/TnLGMiuM"}]},{"city":"台北市","name":"Funbox-大葉高島屋店","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/66Uk4NPj"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/QCnSiQa"}]},{"city":"台北市","name":"Funbox-信義新天地A8館","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/XEnB0Qw"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Xmp01QK"}]},{"city":"台北市","name":"Funbox-潤泰南港車站店","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/NW6xL1K"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/nMPeR0d"}]},{"city":"台北市","name":"Funbox-天母三越","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/WVaIV4v"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/NTblQaS"}]},{"city":"台北市","name":"Funbox-遠百信義A13","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/wu7LovDT"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Sl9AxvH"}]},{"city":"台北市","name":"Funbox-台北大巨蛋","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/xN5k7AQ"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/qTrOxzd9"}]},{"city":"新北市","name":"Funbox-板橋遠百中山店","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/71lyBUp"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/vGBAFG6"}]},{"city":"新北市","name":"Funbox-中和環球","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/YNZarhZ"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/UvK10mZ"}]},{"city":"新北市","name":"Funbox-板橋大遠百","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/SFPfO7w"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/SVNMeQ0"}]},{"city":"新北市","name":"Funbox-汐科遠雄","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/ZaZ7S4H"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/tMu3Vs6"}]},{"city":"新北市","name":"Funbox-淡水禮萊廣場店","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/OFtybX3"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/voHxeF0"}]},{"city":"新北市","name":"Funbox-宏匯廣場","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/X8eUkDl"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/ox5YlZT"}]},{"city":"新北市","name":"Funbox-新店裕隆城","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/uBNp2h0"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/p8LHFlu"}]},{"city":"桃園市","name":"Funbox-桃園站前","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/U2TNZl2"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/8prz5TE"}]},{"city":"桃園市","name":"Funbox-桃園環球A19","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/Ud543uJ"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Saz4e3O"}]},{"city":"新竹市","name":"Funbox-新竹遠東","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/8bMUbY0"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/paI6XQ9"}]},{"city":"新竹市","name":"Funbox-新竹遠雄湳雅","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/Yb8OkpK"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/OnyNr9f"}]},{"city":"台中市","name":"Funbox-台中中友","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/vUh4LYI"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Q31sVF0"}]},{"city":"台中市","name":"Funbox-豐原太平洋","products":[{"product":"BX-54 凱旋極神","url":"https://lin.ee/QPe5zoF"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/n7WDsWs"}]},{"city":"台中市","name":"Funbox-廣三SOGO","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/yCJKjkeR"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/yasbNxT"}]},{"city":"台中市","name":"Funbox-台中港三井","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/Y49M9pQ"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/9fohUlZ"}]},{"city":"雲林縣","name":"來玩聚-斗六家樂福","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/T1w7Oqw"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/R4Ciuom"}]},{"city":"嘉義市","name":"Funbox-嘉義遠東","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/Zfwj0MW"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/PIRtGqP"}]},{"city":"嘉義市","name":"Funbox-嘉義三越","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/xGtLna7"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/6cQESZS"}]},{"city":"台南市","name":"Funbox-台南遠百","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/QA9KITw"},{"product":"CX-20 豪華改造組","url":"https://lin.ee/993Uxru"}]},{"city":"台南市","name":"Funbox-台南三井","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/YguEzzl"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/7cgUKhC"}]},{"city":"台南市","name":"來玩聚-台南新仁家樂福","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/R0FwYU6"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/nBA7w3W"}]},{"city":"高雄市","name":"Funbox-高雄漢神","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/s9mh8PP"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/vs22InI"}]},{"city":"高雄市","name":"Funbox-高雄SOGO","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/s1S2CeR"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/tZEr5Vl"}]},{"city":"高雄市","name":"Funbox-高雄大遠百","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/QjE1o6p"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Z3rirzr"}]},{"city":"高雄市","name":"Funbox-漢神巨蛋","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/rN3BRt6"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/xn3wBX2"}]},{"city":"高雄市","name":"Funbox-夢時代二館","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/tKj1DW7"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/8oC9NXn"}]},{"city":"高雄市","name":"Funbox-高雄大立","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/pXq29iO"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/zPduZK4"}]},{"city":"高雄市","name":"Funbox-義享天地","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/VVM2FNW"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/UZDpkru"}]},{"city":"高雄市","name":"Funbox-大魯閣新光","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/T9d4xtg"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/8ZtErs1"}]},{"city":"高雄市","name":"來玩聚-新楠店","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/58Q07V4"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/wOssFZG"}]},{"city":"高雄市","name":"來玩聚-楠梓家樂福","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/rBGnj1r"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/zLUY77C"}]},{"city":"高雄市","name":"來玩聚-鳳山家樂福","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/td3YhrA"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/sTNVsBz"}]},{"city":"屏東縣","name":"Funbox-屏東太平洋","products":[{"product":"BX-54 凱旋極神","url":"https://lin.ee/PKYZT66"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/ZnmkjOT"}]},{"city":"屏東縣","name":"Funbox-屏東環球","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/Qar4jlB"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/8PDdZtj"}]},{"city":"屏東縣","name":"來玩聚-新屏家樂福","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/S3HfB31"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Yf6OnpX"}]},{"city":"宜蘭縣","name":"Funbox-新月廣場","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/vRaRohUS"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/YOu8gvO"}]},{"city":"花蓮縣","name":"Funbox-花蓮店","products":[{"product":"BX-54 凱旋極神","url":"https://lin.ee/TLfwFg0"},{"product":"CX-20 豪華改造組","url":"https://lin.ee/Z6BIuBW"}]},{"city":"台東縣","name":"Funbox-台東秀泰","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/pvHeH3E"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/XKdDbYp"}]},{"city":"台北市","name":"Funbox-美麗華","products":[{"product":"BX-54 凱旋極神","url":"https://lin.ee/ZrgfmrJ"},{"product":"CX-20 鳳凰原力","url":"https://lin.ee/qq2x0l8"}]},{"city":"新竹市","name":"Funbox-新竹巨城","products":[{"product":"BX-54 凱旋極神","url":"https://lin.ee/WF5Zfs8"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/V9yyt07"}]},{"city":"新竹縣","name":"Funbox-竹北遠東","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/x0gpksTb"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/OKIxAS1"}]},{"city":"台中市","name":"Funbox-新光三越台中中港","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/ZFW7vny"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Y05HnD0"}]},{"city":"台南市","name":"Funbox-南紡購物中心","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/WJebdDt"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/TeutJZF"}]},{"city":"高雄市","name":"Funbox-義大二館","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/PIyaIMv"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/oNOREaA"}]},{"city":"台東縣","name":"來玩聚-台東家樂福","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/5ShBl3r"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/WI8Rdx4"}]},{"city":"台南市","name":"Funbox-台南西門","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/q0RjjYG"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/xwJnxAM"}]}]</script>
+<script id="draw-data" type="application/json">[{"city":"台北市","name":"Funbox-台北忠孝遠東SOGO","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/QmiRlTg"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/X0tq40y"}],"slot":"11:00"},{"city":"台北市","name":"Funbox-新光三越站前店","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/qv5rcVN"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/oS8XeoS"}],"slot":"11:00"},{"city":"台北市","name":"Funbox-天母SOGO","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/9wf803S"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/TnLGMiuM"}],"slot":"11:00"},{"city":"台北市","name":"Funbox-大葉高島屋店","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/66Uk4NPj"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/QCnSiQa"}],"slot":"11:00"},{"city":"台北市","name":"Funbox-信義新天地A8館","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/XEnB0Qw"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Xmp01QK"}],"slot":"11:00"},{"city":"台北市","name":"Funbox-潤泰南港車站店","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/NW6xL1K"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/nMPeR0d"}],"slot":"11:00"},{"city":"台北市","name":"Funbox-天母三越","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/WVaIV4v"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/NTblQaS"}],"slot":"11:00"},{"city":"台北市","name":"Funbox-遠百信義A13","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/wu7LovDT"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Sl9AxvH"}],"slot":"11:00"},{"city":"台北市","name":"Funbox-台北大巨蛋","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/xN5k7AQ"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/qTrOxzd9"}],"slot":"11:00"},{"city":"新北市","name":"Funbox-板橋遠百中山店","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/71lyBUp"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/vGBAFG6"}],"slot":"11:00"},{"city":"新北市","name":"Funbox-中和環球","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/YNZarhZ"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/UvK10mZ"}],"slot":"11:00"},{"city":"新北市","name":"Funbox-板橋大遠百","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/SFPfO7w"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/SVNMeQ0"}],"slot":"11:00"},{"city":"新北市","name":"Funbox-汐科遠雄","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/ZaZ7S4H"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/tMu3Vs6"}],"slot":"11:00"},{"city":"新北市","name":"Funbox-淡水禮萊廣場店","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/OFtybX3"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/voHxeF0"}],"slot":"11:00"},{"city":"新北市","name":"Funbox-宏匯廣場","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/X8eUkDl"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/ox5YlZT"}],"slot":"11:00"},{"city":"新北市","name":"Funbox-新店裕隆城","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/uBNp2h0"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/p8LHFlu"}],"slot":"11:00"},{"city":"桃園市","name":"Funbox-桃園站前","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/U2TNZl2"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/8prz5TE"}],"slot":"11:00"},{"city":"桃園市","name":"Funbox-桃園環球A19","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/Ud543uJ"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Saz4e3O"}],"slot":"11:00"},{"city":"新竹市","name":"Funbox-新竹遠東","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/8bMUbY0"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/paI6XQ9"}],"slot":"11:00"},{"city":"新竹市","name":"Funbox-新竹遠雄湳雅","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/Yb8OkpK"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/OnyNr9f"}],"slot":"待公告"},{"city":"台中市","name":"Funbox-台中中友","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/vUh4LYI"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Q31sVF0"}],"slot":"11:00"},{"city":"台中市","name":"Funbox-豐原太平洋","products":[{"product":"BX-54 凱旋極神","url":"https://lin.ee/QPe5zoF"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/n7WDsWs"}],"slot":"11:00"},{"city":"台中市","name":"Funbox-廣三SOGO","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/yCJKjkeR"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/yasbNxT"}],"slot":"11:00"},{"city":"台中市","name":"Funbox-台中港三井","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/Y49M9pQ"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/9fohUlZ"}],"slot":"11:00"},{"city":"雲林縣","name":"來玩聚-斗六家樂福","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/T1w7Oqw"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/R4Ciuom"}],"slot":"10:00"},{"city":"嘉義市","name":"Funbox-嘉義遠東","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/Zfwj0MW"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/PIRtGqP"}],"slot":"11:00"},{"city":"嘉義市","name":"Funbox-嘉義三越","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/xGtLna7"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/6cQESZS"}],"slot":"11:00"},{"city":"台南市","name":"Funbox-台南遠百","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/QA9KITw"},{"product":"CX-20 豪華改造組","url":"https://lin.ee/993Uxru"}],"slot":"11:00"},{"city":"台南市","name":"Funbox-台南三井","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/YguEzzl"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/7cgUKhC"}],"slot":"11:00"},{"city":"台南市","name":"來玩聚-台南新仁家樂福","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/R0FwYU6"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/nBA7w3W"}],"slot":"11:00"},{"city":"高雄市","name":"Funbox-高雄漢神","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/s9mh8PP"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/vs22InI"}],"slot":"11:00"},{"city":"高雄市","name":"Funbox-高雄SOGO","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/s1S2CeR"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/tZEr5Vl"}],"slot":"11:00"},{"city":"高雄市","name":"Funbox-高雄大遠百","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/QjE1o6p"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Z3rirzr"}],"slot":"11:00"},{"city":"高雄市","name":"Funbox-漢神巨蛋","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/rN3BRt6"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/xn3wBX2"}],"slot":"11:00"},{"city":"高雄市","name":"Funbox-夢時代二館","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/tKj1DW7"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/8oC9NXn"}],"slot":"11:00"},{"city":"高雄市","name":"Funbox-高雄大立","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/pXq29iO"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/zPduZK4"}],"slot":"11:00"},{"city":"高雄市","name":"Funbox-義享天地","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/VVM2FNW"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/UZDpkru"}],"slot":"11:00"},{"city":"高雄市","name":"Funbox-大魯閣新光","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/T9d4xtg"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/8ZtErs1"}],"slot":"11:00"},{"city":"高雄市","name":"來玩聚-新楠店","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/58Q07V4"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/wOssFZG"}],"slot":"10:00"},{"city":"高雄市","name":"來玩聚-楠梓家樂福","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/rBGnj1r"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/zLUY77C"}],"slot":"10:00"},{"city":"高雄市","name":"來玩聚-鳳山家樂福","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/td3YhrA"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/sTNVsBz"}],"slot":"11:00"},{"city":"屏東縣","name":"Funbox-屏東太平洋","products":[{"product":"BX-54 凱旋極神","url":"https://lin.ee/PKYZT66"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/ZnmkjOT"}],"slot":"11:00"},{"city":"屏東縣","name":"Funbox-屏東環球","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/Qar4jlB"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/8PDdZtj"}],"slot":"11:00"},{"city":"屏東縣","name":"來玩聚-新屏家樂福","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/S3HfB31"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Yf6OnpX"}],"slot":"11:00"},{"city":"宜蘭縣","name":"Funbox-新月廣場","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/vRaRohUS"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/YOu8gvO"}],"slot":"11:00"},{"city":"花蓮縣","name":"Funbox-花蓮店","products":[{"product":"BX-54 凱旋極神","url":"https://lin.ee/TLfwFg0"},{"product":"CX-20 豪華改造組","url":"https://lin.ee/Z6BIuBW"}],"slot":"11:00"},{"city":"台東縣","name":"Funbox-台東秀泰","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/pvHeH3E"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/XKdDbYp"}],"slot":"11:00"},{"city":"台北市","name":"Funbox-美麗華","products":[{"product":"BX-54 凱旋極神","url":"https://lin.ee/ZrgfmrJ"},{"product":"CX-20 鳳凰原力","url":"https://lin.ee/qq2x0l8"}],"slot":"待公告"},{"city":"新竹市","name":"Funbox-新竹巨城","products":[{"product":"BX-54 凱旋極神","url":"https://lin.ee/WF5Zfs8"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/V9yyt07"}],"slot":"待公告"},{"city":"新竹縣","name":"Funbox-竹北遠東","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/x0gpksTb"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/OKIxAS1"}],"slot":"11:00"},{"city":"台中市","name":"Funbox-新光三越台中中港","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/ZFW7vny"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/Y05HnD0"}],"slot":"11:00"},{"city":"台南市","name":"Funbox-南紡購物中心","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/WJebdDt"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/TeutJZF"}],"slot":"11:00"},{"city":"高雄市","name":"Funbox-義大二館","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/PIyaIMv"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/oNOREaA"}],"slot":"11:00"},{"city":"台東縣","name":"來玩聚-台東家樂福","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/5ShBl3r"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/WI8Rdx4"}],"slot":"11:00"},{"city":"台南市","name":"Funbox-台南西門","products":[{"product":"BX-54 凱旋極神0-70LP","url":"https://lin.ee/q0RjjYG"},{"product":"CX-20 豪華改造組C","url":"https://lin.ee/xwJnxAM"}],"slot":"11:00"}]</script>
 
 <script>
 (function () {
@@ -675,6 +686,7 @@
       var price = m ? m[2] : "";
       ALL.push({
         city: store.city,
+        slot: store.slot,
         store: store.name,
         product: name,
         code: getCode(name),
@@ -691,6 +703,10 @@
   ALL.forEach(function (d) { if (itemCodes.indexOf(d.code) === -1) itemCodes.push(d.code); });
   itemCodes.sort();
 
+  var times = [];
+  ALL.forEach(function (d) { if (times.indexOf(d.slot) === -1) times.push(d.slot); });
+  times.sort();
+
   function readJson(key, fallback) {
     try { return JSON.parse(localStorage.getItem(key) || "null") || fallback; }
     catch (e) { return fallback; }
@@ -701,7 +717,7 @@
 
   var drawn = readJson(DRAWN_KEY, {});
   // Empty set == no filter on that dimension (show everything).
-  var state = { cities: new Set(), items: new Set(), pos: 0 };
+  var state = { cities: new Set(), items: new Set(), times: new Set(), pos: 0 };
   var directoryQuery = "";
   var hideDrawn = false;
   var savedPos = readJson(POS_KEY, null);
@@ -710,6 +726,7 @@
   function matchesFilter(d) {
     if (state.cities.size && !state.cities.has(d.city)) return false;
     if (state.items.size && !state.items.has(d.code)) return false;
+    if (state.times.size && !state.times.has(d.slot)) return false;
     return true;
   }
 
@@ -773,6 +790,14 @@
   }
   function buildItemChips() {
     buildMultiSelectGroup(itemFilters, "全部品項", itemCodes, state.items, itemCount);
+  }
+
+  var timeFilters = document.getElementById("timeFilters");
+  function timeCount(slot) {
+    return ALL.filter(function (d) { return slot === null ? true : d.slot === slot; }).length;
+  }
+  function buildTimeChips() {
+    buildMultiSelectGroup(timeFilters, "全部時段", times, state.times, timeCount);
   }
 
   document.getElementById("resetBtn").addEventListener("click", function () {
@@ -867,6 +892,9 @@
     Array.prototype.forEach.call(itemFilters.children, function (chip, i) {
       chip.setAttribute("aria-pressed", i === 0 ? (state.items.size === 0 ? "true" : "false") : (state.items.has(itemCodes[i - 1]) ? "true" : "false"));
     });
+    Array.prototype.forEach.call(timeFilters.children, function (chip, i) {
+      chip.setAttribute("aria-pressed", i === 0 ? (state.times.size === 0 ? "true" : "false") : (state.times.has(times[i - 1]) ? "true" : "false"));
+    });
   }
 
   var directoryRoot = document.getElementById("directoryRoot");
@@ -888,7 +916,7 @@
     var q = directoryQuery.trim().toLowerCase();
 
     cities.forEach(function (city) {
-      var storesInCity = STORES.filter(function (s) { return s.city === city && s.products.length; });
+      var storesInCity = STORES.filter(function (s) { return s.city === city && s.products.length && (!state.times.size || state.times.has(s.slot)); });
       var cityBlocks = [];
       var cityTotalItems = 0;
 
@@ -922,7 +950,7 @@
         storeDetails.className = "store";
         storeDetails.open = !!q;
         var sSummary = document.createElement("summary");
-        sSummary.innerHTML = "<span>" + store.name + "</span><span class=\"store-meta\">" + block.products.length + " 抽</span>";
+        sSummary.innerHTML = "<span>" + store.name + "</span><span class=\"slot-badge\">" + (store.slot || "") + "</span><span class=\"store-meta\">" + block.products.length + " 抽</span>";
         storeDetails.appendChild(sSummary);
 
         var ul = document.createElement("ul");
@@ -1006,6 +1034,7 @@
 
   buildChips();
   buildItemChips();
+  buildTimeChips();
   buildDirectory();
   render();
 })();
